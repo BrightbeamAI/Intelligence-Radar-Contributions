@@ -43,11 +43,9 @@ body:
         - label: "Operations, economics and sovereignty"
         - label: "Compute and hardware"
         - label: "Sector: Financial services"
-        - label: "Sector: Insurance"
         - label: "Sector: Pharma and biotech"
         - label: "Sector: Medtech"
         - label: "Sector: Manufacturing"
-        - label: "Sector: Public services"
   - type: textarea
     id: experience
     attributes:

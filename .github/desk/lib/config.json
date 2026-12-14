@@ -43,11 +43,9 @@
  "lead_form": "apply-lead.yml",
  "sectors": {
   "financial-services": "Financial services",
-  "insurance": "Insurance",
   "pharma-and-biotech": "Pharma and biotech",
   "medtech": "Medtech",
-  "manufacturing": "Manufacturing",
-  "public-services": "Public services"
+  "manufacturing": "Manufacturing"
  },
  "labels": {
   "contribution": "1f6feb",
