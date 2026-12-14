@@ -8,7 +8,7 @@ export const KINDS = ['review', 'correction', 'evidence', 'label-change', 'new-e
 export const INTELLIGENCE = ['Use', 'Trial', 'Evaluate', 'Wait', 'Prepare'];
 export const ENTERPRISE = ['Revisit', 'Test', 'Plan for', 'Watch'];
 export const RELATIONS = ['supports', 'challenges', 'qualifies'];
-export const SECTORS = ['financial-services', 'insurance', 'pharma-and-biotech', 'medtech', 'manufacturing', 'public-services'];
+export const SECTORS = ['financial-services', 'pharma-and-biotech', 'medtech', 'manufacturing'];
 // entry sections: payload key -> heading in source/entries/IR-xxx.md ("judgement" is the text before the first heading)
 export const SECTIONS = { where: 'Where it fits', test: 'Test before committing', failure: 'Failure to watch', examples: 'Examples', owner: 'Owner' };
 export const SECTION_NAMES = { title: 'Title', judgement: 'Judgement', ...SECTIONS };

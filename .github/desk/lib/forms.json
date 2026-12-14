@@ -26,11 +26,9 @@
  ],
  "sectors": {
   "financial-services": "Financial services",
-  "insurance": "Insurance",
   "pharma-and-biotech": "Pharma and biotech",
   "medtech": "Medtech",
-  "manufacturing": "Manufacturing",
-  "public-services": "Public services"
+  "manufacturing": "Manufacturing"
  },
  "forms": [
   {
@@ -822,11 +820,9 @@
       "Operations, economics and sovereignty",
       "Compute and hardware",
       "Sector: Financial services",
-      "Sector: Insurance",
       "Sector: Pharma and biotech",
       "Sector: Medtech",
-      "Sector: Manufacturing",
-      "Sector: Public services"
+      "Sector: Manufacturing"
      ]
     },
     {
